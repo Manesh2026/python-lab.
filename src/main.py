@@ -1,9 +1,17 @@
 from utils import square, is_even, celsius_to_fahrenheit
+def main():
+    # 2. Prompt for name and print greeting
+    name = input("Enter your name: ")
+    print(greet(name))
+def main():
+    # 2. Prompt for name and print greeting
+    name = input("Enter your name: ")
+    print(greet(name))
 
 def main():
     # Prompt the user for a number
     user_input = input("Enter a number: ")
-    
+
     # Convert the input string to a float so we can do math with it
     number = float(user_input)
 
@@ -21,3 +29,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
